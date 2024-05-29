@@ -111,12 +111,12 @@
 
 ## Bonuses: 
 
-AWS image upload
+## AWS image upload
 
 users should be able to upload and store an image instead of a link
 
-Add a map feature inside of list details 
+## Google Maps Api - Add a map feature inside of list details 
 
-Add get directions
+
 
 
