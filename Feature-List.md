@@ -113,9 +113,11 @@
 
 ## AWS image upload
 
-users should be able to upload and store an image instead of a link
+Users should be able to upload and store an image instead of a link
 
-## Google Maps Api - Add a map feature inside of list details 
+## Google Maps Api 
+
+Add a map feature inside of list details 
 
 
 
