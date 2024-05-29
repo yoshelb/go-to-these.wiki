@@ -60,7 +60,7 @@
  # Search
 
 * Users should be able to search for a place they've been via the google places API 
-* Users should be able to search for a list by category or location 
+
 
 
 # IMAGES - CRUD
@@ -118,6 +118,10 @@ Users should be able to upload and store an image instead of a link
 ## Google Maps Api 
 
 Add a map feature inside of list details 
+
+## Add filter to lists
+
+*Users should be able to search for a list by category or location 
 
 
 
