@@ -121,7 +121,7 @@ Add a map feature inside of list details
 
 ## Add filter to lists
 
-*Users should be able to search for a list by category or location 
+Users should be able to search for a list by category or location 
 
 
 
