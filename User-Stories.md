@@ -12,9 +12,7 @@ As a User I want to be able to organize my places by different categories or loc
 
 As a User I want to be able to find places so that I can keep them in reviews and lists. 
 
-# Images:
 
-As a User I want to be able to add images to a place review so that I can remember what I had or did at that place. I want to be able to delete photos and add new ones later.
 
 # Friends:
 
@@ -27,6 +25,10 @@ As a User I would like to be able to se lists that my friends share.
 As a user I want to be able to upload an image I took not just an img url.
 
 As a User I would like to see 
+
+## Add Images to Reviews:
+
+As a User I want to be able to add images to a place review so that I can remember what I had or did at that place. I want to be able to delete photos and add new ones later.
 
 
 Inherit: Users
