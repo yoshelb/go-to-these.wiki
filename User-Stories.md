@@ -132,12 +132,7 @@
 # Bonus: AWS and Map in Details
 
 
-
-As a User I would like to see 
-
-## Add Images to Reviews:
-
-# 1. Reviews/Spots:
+# Add Images to Reviews:
 
 ## Create Review Image
 
@@ -166,6 +161,11 @@ As a User I would like to see
             * So that I can remove images when they are no longer relevant to me. 
 
 
+# Google Maps map;
+* As a logged in user I would like to be able to see all my spots in a list on a map.
+    * When I am on the /myspots/:id page:
+       * I want to be able to see a dynamic map of the spots on my list.
+          * So that I can see where each spot is in relationshop to one another. 
 
 
 
