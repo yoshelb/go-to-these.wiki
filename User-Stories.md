@@ -1,6 +1,78 @@
-# Reviews:
+# 1. Reviews/Spots:
 
-As a User I want to be able to keep track of places I've been, if I liked them or not, and some comments about my experience. I want to be able to delete or update these reviews as my experience of the place changes.
+## Create Reviews
+
+* As a logged in user I want to be able to create a new review for a new place.
+    * When I click create a new review I want to take me to a form to create a review:
+        * I want the form to allow me to rate the place and add a comment. From within this form I want to be able to add it to a list.
+            * So that I can keep record of places I have been and what I think of them.
+
+
+## View Reviews
+
+* As a logged in User I want to be able to view all places I have reviewed.
+    * When I am on the /myspots page:
+        * I want to view all of my reviewed spots.
+    * When I am on the /myspots/:id page:
+        * I want to view the details of the spot and its review.
+            * So that I can keep record of places I have been and what I think of them.
+
+
+## Update Reviews
+
+* As a logged in User I want to be able to edit reviews.
+    * When I am on the /myspots/:id page:
+        * I want to be able to update the comment and rating of my review.
+            * So that I can update the rating and review of a place based on my experience. 
+
+
+## Delete Reviews
+
+* As a logged in User I want to be able to delete reviews.
+    * When I am on the /myspots/:id page and the /myspots page:
+        * I want to be able to delete a place/ review. When I delete a review it will remove it from my places. 
+            * So that I can remove reviews/places when they are no longer relevant to me. 
+
+
+***
+
+# 1. Reviews/Spots:
+
+## Create Reviews
+
+* As a logged in user I want to be able to create a new review for a new place.
+    * When I click create a new review I want to take me to a form to create a review:
+        * I want the form to allow me to rate the place and add a comment. From within this form I want to be able to add it to a list.
+            * So that I can keep record of places I have been and what I think of them.
+
+
+## View Reviews
+
+* As a logged in User I want to be able to view all places I have reviewed.
+    * When I am on the /myspots page:
+        * I want to view all of my reviewed spots.
+    * When I am on the /myspots/:id page:
+        * I want to view the details of the spot and its review.
+            * So that I can keep record of places I have been and what I think of them.
+
+
+## Update Reviews
+
+* As a logged in User I want to be able to edit reviews.
+    * When I am on the /myspots/:id page:
+        * I want to be able to update the comment and rating of my review.
+            * So that I can update the rating and review of a place based on my experience. 
+
+
+## Delete Reviews
+
+* As a logged in User I want to be able to delete reviews.
+    * When I am on the /myspots/:id page and the /myspots page:
+        * I want to be able to delete a place/ review. When I delete a review it will remove it from my places. 
+            * So that I can remove reviews/places when they are no longer relevant to me. 
+     
+
+I want to be able to delete or update these reviews as my experience of the place changes.
 
 
 # Lists:
