@@ -1,4 +1,4 @@
-# 1. Reviews/Spots:
+# 1.  Reviews/Spots:
 
 ## Create Reviews
 
@@ -36,7 +36,7 @@
 
 ***
 
-# 2. Lists:
+# 2.  Lists:
 
 ## Create a List
 
@@ -91,7 +91,7 @@
 
 ***
 
-# 3 Friends:
+# 3.  Friends:
 
 ## Create a Friend
 
@@ -126,7 +126,8 @@
 
 
 
-
+***
+***
 
 # Bonus: AWS and Map in Details
 
